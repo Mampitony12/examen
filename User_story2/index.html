@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Liste des Messages</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Liste des messages</h1>
+  <div class="container">
+    <div id="messages">
+      <h2><strong>Messages</strong></h2>
+    </div>
+    <div id="details">
+      <p>Sélectionnez un message pour voir les détails.</p>
+    </div>
+  </div>
+
+  <div id="form-container">
+    <h2>Ajouter un nouveau message</h2>
+    <form id="message-form">
+      <textarea id="message-content" placeholder="Écrivez votre message ici..." required></textarea>
+      <input type="hidden" id="user-id" value="2">
+      <button type="submit">Envoyer</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
